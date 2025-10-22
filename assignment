@@ -1,0 +1,210 @@
+package basics;
+
+      public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub 
+
+        int[] a = new int [5];
+        a[0]= 10; // index 0 1st element 
+        a[1]= 12; // index 1 2nd element 
+        a[2]= 14; // index 2 3rd element 
+        a[3]= 16; // index 3 4th element
+        a[4]= 18; // index 4 5th element 
+
+        System.out.println("1st element: "+a[0]);
+    }
+}
+
+1st element: 10
+
+=== Code Execution Successful ===
+
+__________ x __________
+
+package basics;
+
+      public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub 
+
+        int[] a = new int [5];
+        a[0]= 10; // index 0 1st element 
+        a[1]= 12; // index 1 2nd element 
+        a[2]= 14; // index 2 3rd element 
+        a[3]= 16; // index 3 4th element
+        a[4]= 18; // index 4 5th element 
+
+        for(int i=0;i<5;i++) {
+        System.out.println("element at index "+i+" "+a[i]);
+        }
+    }
+}
+
+__________ x ___________
+
+package basics;
+
+      public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub 
+
+        int[] a = new int [5];
+        a[0]= 10; // index 0 1st element 
+        a[1]= 12; // index 1 2nd element 
+        a[2]= 14; // index 2 3rd element 
+        a[3]= 16; // index 3 4th element
+        a[4]= 18; // index 4 5th element 
+
+        for(int i=0;i<5;i++) {
+        System.out.println(+a[i]);
+        }
+    }
+}
+
+10
+12
+14
+16
+18
+
+=== Code Execution Successful ===
+
+____________ x ___________
+
+package basics;
+
+      public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub 
+
+        String[] fruits= {" apple","mango","banana","dragon fruit ","cherry"};
+
+        for(int i=0;i<5;i++) {
+        System.out.println( "element at index "+i+" "+fruits[i]);
+
+        }
+    }
+}
+
+element at index 0  apple
+element at index 1 mango
+element at index 2 banana
+element at index 3 dragon fruit 
+element at index 4 cherry
+
+=== Code Execution Successful ===
+
+_________ x __________
+
+ package basics; 
+
+      public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-grnerated method stub
+
+        // int[row][col]
+
+        int[][] calc = {
+            {1,2,3},
+            {4,5,6},
+            {7,8,9}
+        };
+        System.out.println("1st row 2nd col element: "+calc[1][2]);
+
+    }
+}
+
+1st row 2nd col element: 6
+
+=== Code Execution Successful ===
+
+_________ x ________
+
+package arrayconcept;
+
+     public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub
+
+        //int[row][col]
+
+        int[][] calc ={
+             {1,2,3},
+             {4,5,6},
+             {7,8,9}
+        };
+
+        // Access elements using nested for loop
+        for (int row = 0; row < calc . length; row++) { // outer loop for rows
+        System.out.println("Row length: "+calc.length);
+        for (int col = 0; col < calc[row].length; col++) { // inner loop for columns 
+        System.out.println("length: "+calc[row].length);
+        System.out.print(calc[row][col]+ " "); // Access and print element 
+        }
+        System.out.println(); // move to the next line after each row
+        }
+    }
+}
+
+Row length: 3
+length: 3
+1 length: 3
+2 length: 3
+3 
+Row length: 3
+length: 3
+4 length: 3
+5 length: 3
+6 
+Row length: 3
+length: 3
+7 length: 3
+8 length: 3
+9 
+
+=== Code Execution Successful ===
+
+__________ x __________
+
+package arrayconcept;
+
+     public class arrayconcept {
+
+
+    public static void main(String[] args) {
+        // TODO Auto-generated method stub
+
+        //int[row][col]
+
+        int[][] calc ={
+             {1,2,3},
+             {4,5,6},
+             {7,8,9}   
+        };
+        for(int[] row:calc) {
+            for(int col:row) {
+                System.out.print(col+" ");
+            }
+            System.out.println();
+
+        }
+    }
+}
+
+1 2 3 
+4 5 6 
+7 8 9 
+
+=== Code Execution Successful ===
